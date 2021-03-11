@@ -8,4 +8,4 @@ header("location:login.php");
 
 ?>
 
-<!-- This Source Code under MIT License by Nafatul & Andika --- PLEASE DON'T REMOVE -->
+<!-- This Source Code under MIT License by Nafatul & Andika --- PLEASE DON'T REMOVE --->

@@ -10,7 +10,7 @@ $password = md5($_POST['password']);
 $login 	  = $_POST['login'];
 
 // Cek Kondisi Input Form
-// Jika Tombol Login telah di klik ..
+// Jika Tombol Login telah di klik .
 if(isset($login)){
 
 	if (empty($username) or empty($password)){

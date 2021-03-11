@@ -10,7 +10,7 @@
   $ft            = $_FILES['bukti']['name'];
   $file          = $_FILES['bukti']['tmp_name'];
 
-  // Jalankan query UPDATE berdasarkan ID yang Datanya kita edit
+  // Jalankan query UPDATE berdasarkan ID yang Datanya kita edit.
   $query  = "UPDATE laporan SET tgl = '$tgl', pengaduan = '$pengaduan', bukti = '$ft' ";
   move_uploaded_file($file, "gambar/".$ft);
 

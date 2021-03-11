@@ -3,7 +3,7 @@
   // Memanggil file koneksi.php untuk membuat koneksi
   include 'koneksi.php';
 
-  // Memulai Session
+  // Memulai Sessions
   session_start();
 
   if(isset($_SESSION['username'])){

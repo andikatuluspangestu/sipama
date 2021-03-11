@@ -9,7 +9,7 @@
 
 </head>
 
-<!-- Background Warna Biru -->
+<!-- Background Warna Biru --->
 <body class="bg-primary">
 
   <!-- Buat Sebuah Container -->

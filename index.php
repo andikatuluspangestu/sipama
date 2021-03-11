@@ -100,7 +100,7 @@
             </tr>
          
             <?php
-              // Agar Nomor Pengaduan terus bertambah 1
+              // Agar Nomor Pengaduan terus bertambah satu
               $no++; 
             } ?>
 
