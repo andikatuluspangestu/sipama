@@ -28,10 +28,10 @@
 </head>
   
   <!-- Background warna biru -->
-  <body class="bg-primary">
+  <body>
     
     <!-- Buat Sebuah Container dengan CARD lalu beri margin-top 5 dan padding 5, lalu tengahkan objek menggunakan 'd-flex justify-content-center' -->
-    <div class="container card mt-5 p-5 d-flex justify-content-center">
+    <div class="container mt-5">
 
         <!-- Buatlah Form dengan method POST -->
         <form method="POST" action="proses_tambah.php" enctype="multipart/form-data" >
