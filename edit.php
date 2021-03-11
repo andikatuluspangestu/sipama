@@ -18,10 +18,7 @@
   $result = mysqli_query($koneksi, $query);
 
   // Periksa query apakah ada error
-  if(!$result){
-    die ("Query gagal dijalankan: ".mysqli_errno($koneksi));
-  } else {
-    // Akan redirect ke halaman index.php
+  if($result){
     echo "<script>window.location='index.php';</script>";
   }
 
