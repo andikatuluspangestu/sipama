@@ -2,7 +2,7 @@
 session_start();
 
 // membuat koneksi 
-$con = mysqli_connect("localhost","root","","layanan_pengaduan");
+include 'koneksi.php';
 
 // Deklarasi variable
 $username = $_POST['username'];
@@ -13,28 +13,19 @@ $login 	  = $_POST['login'];
 // Jika Tombol Login telah di klik .
 if(isset($login)){
 
-	if (empty($username) or empty($password)){
+	// Cek ke database, apakah username dan passowrd yang dimasukan ada
+	$query = mysqli_query($koneksi,"select * from login where username = '$username' and password = '$password'");
+		
+	if (mysqli_num_rows($query) > 0){
 
-		// Cek apakah Username dan Password apakah kosong atau tidak.
-		echo "<script>alert('Login Gagal.. Form tidak boleh kosong!'); </script>";
-		header('location:login.php');
+		$cek = mysqli_fetch_array($query);
+		$_SESSION['username'] = $cek['username'];
+		header("location: index.php");
 
 	} else {
 
-		// Cek ke database, apakah username dan passowrd yang dimasukan ada
-		$query = mysqli_query($con,"select * from login where user_login = '$username' and pass_login = '$password'");
-		
-		if (mysqli_num_rows($query) > 0){
+		header("location:login.php");
 
-			$r = mysqli_fetch_array($query);
-			$_SESSION['username'] = $r['user_login'];
-
-			header("location: index.php");
-		} else {
-
-			header("location:login.php");
-
-		}
 	}
 }
 
