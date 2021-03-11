@@ -12,10 +12,10 @@
 	$submit   = $_POST['daftar']; // Untuk Menampung Value Submit
 
 	// Proses Enkripsi Password
-	$pass = md5($_POST['password']);
+	$password = md5($_POST['password']);
 
 	// Menambahkan Username dan Password ke Database
-	$ins = mysqli_query($koneksi,"insert into login(user_login,pass_login) values ('$username','$pass')");
+	$ins = mysqli_query($koneksi,"insert into login(username,password) values ('$username','$password')");
 
 // Cek Kondisi Input Form
 // Jika Tombol Registrasi telah di klik ..
@@ -27,7 +27,7 @@ if(isset($submit)){
 		// Jika Form kosong maka akan ada peringatan dan tidak dikembalikan ke halaman REGISTER
 		echo "<script>alert('Form tidak boleh kosong'); window.location=('register.php') </script>";
 
-	}else{
+	} else{
 
 		// Jika Form sudah di isi maka akan dibawa ke halaman LOGIN
 		echo "<script>alert('Data berhasil di Tambah'); window.location=('login.php');</script>";
