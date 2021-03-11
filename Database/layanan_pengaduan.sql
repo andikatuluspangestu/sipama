@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Waktu pembuatan: 07 Mar 2021 pada 04.50
+-- Waktu pembuatan: 11 Mar 2021 pada 08.26
 -- Versi server: 10.4.17-MariaDB
 -- Versi PHP: 7.4.13
 
@@ -39,9 +39,9 @@ CREATE TABLE `laporan` (
 --
 
 INSERT INTO `laporan` (`id`, `tgl`, `pengaduan`, `bukti`) VALUES
-(31, '06/03/2021', '	Lapor!! Alhamdulillah Macan saya sekarang lemah lembut hehe...', '5_6244555416689180701.jpg'),
-(32, '06/03/2021', 'Selamat malam, mau lapor jadi gini ini macan saya pak hehe.. :)', 'photo-1477764250597-dffe9f601ae8.jpeg'),
-(35, '07/03/2021', 'Alhamdulillah, cauacnya cerah, jadi bisa berkebun..', '5_6104689317068669181.png');
+(55, '11/03/2021', 'lorem', '5_6244555416689180701.jpg'),
+(62, '11/03/2021', 'tes', 'php-1024x538.png'),
+(63, '11/03/2021', 'tes12345', 'photo-1477764250597-dffe9f601ae8.jpeg');
 
 -- --------------------------------------------------------
 
@@ -51,16 +51,17 @@ INSERT INTO `laporan` (`id`, `tgl`, `pengaduan`, `bukti`) VALUES
 
 CREATE TABLE `login` (
   `id_login` int(11) NOT NULL,
-  `user_login` varchar(30) NOT NULL,
-  `pass_login` varchar(50) NOT NULL
+  `username` varchar(30) NOT NULL,
+  `password` varchar(50) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
 -- Dumping data untuk tabel `login`
 --
 
-INSERT INTO `login` (`id_login`, `user_login`, `pass_login`) VALUES
-(9, 'masyarakat', 'd9a8c6c010a37fdc9850fe6d8c064880');
+INSERT INTO `login` (`id_login`, `username`, `password`) VALUES
+(9, 'masyarakat', 'd9a8c6c010a37fdc9850fe6d8c064880'),
+(12, 'andikatulus', '9fc42c9730420cfec946f013e8ea94ae');
 
 --
 -- Indexes for dumped tables
@@ -86,13 +87,13 @@ ALTER TABLE `login`
 -- AUTO_INCREMENT untuk tabel `laporan`
 --
 ALTER TABLE `laporan`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=64;
 
 --
 -- AUTO_INCREMENT untuk tabel `login`
 --
 ALTER TABLE `login`
-  MODIFY `id_login` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id_login` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
