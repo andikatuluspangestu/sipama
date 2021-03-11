@@ -1,20 +1,6 @@
  <?php
 
-  // Memanggil file koneksi.php untuk membuat koneksi
-  include 'koneksi.php';
-
-  // Memulai Sessions
-  session_start();
-
-  if(isset($_SESSION['username'])){
-
-      $username = $_SESSION['username'];
-
-  } else{
-
-      header("location:login.php");
-      
-  }
+  include 'session.php';
 
   // Mengecek apakah di url ada nilai GET ID
   if (isset($_GET['id'])) {
@@ -34,22 +20,14 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Edit Pengaduan</title>
+    <title>Ubah Pengaduan</title>
     
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
-
-    <!-- Google Fonts Poppins CDN -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
 
   </head>
-  <body class="bg-primary" style="font-family: 'Poppins', sans-serif;">
-
-      <div class="container mt-5 p-5 card d-flex justify-content-center shadow-lg">
-
+  <body>
         <!-- Buat Form dengan method POST -->
-        <form method="POST" action="edit.php" enctype="multipart/form-data" >
+        <form class="p-5" method="POST" action="edit.php" enctype="multipart/form-data">
 
           <!-- Teks Judul Ubah Pengaduan -->
           <h3 class="text-center text-primary"> Ubah Pengaduan</h3>
@@ -60,14 +38,14 @@
           <!-- Form Tanggal Pengaduan -->
           <div>
             <br>
-            <label>Tanggal Pengaduan</label>
+            Tanggal Pengaduan
             <input class="form-control" type="text" name="tgl" value="<?php echo $data['tgl']; ?>" readonly />
           </div>
 
           <!-- Form Pengaduan -->
           <div>
             <br>
-            <label>Pengaduan</label>
+            Pengaduan
             <textarea class="form-control" type="text" name="pengaduan">
             <?php echo $data['pengaduan']; ?>
             </textarea>
@@ -76,16 +54,16 @@
           <!-- Buatlah div lalu isi dengan LABEL (OPSIONAL) dan Form input dengan class 'form-control' lalu beri margin 1 -->
           <div>
             <br>
-            <label>Bukti</label>
-            <input type="file" name="bukti" class="form-control form-control-sm" accept=".jpg, .jpeg, .png, .gif">
+            Bukti
+            <input type="file" name="bukti" class="form-control" accept=".jpg, .jpeg, .png, .gif">
           </div>
 
           <!-- Review Bukti Sebelumnya -->
           <div>
             <br>
-            <label>Foto Bukti Sebelumnya</label>
+            Foto Bukti Sebelumnya
             <br>
-            <img class="rounded m-1 img-thumbnail" src="gambar/<?php echo $data['bukti']; ?>" width=200>
+            <img class="img-thumbnail" src="gambar/<?php echo $data['bukti']; ?>" width=200>
           </div>
 
           <!-- Tombol Simpan Perubahan -->
@@ -96,8 +74,6 @@
           </div>
 
       </form>
-      </div>
-      
   </body>
 </html>
 
