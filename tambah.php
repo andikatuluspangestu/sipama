@@ -41,12 +41,6 @@
             <textarea class="form-control m-1" type="text" name="pengaduan" /></textarea>
           </div>
 
-          <!-- Buatlah div lalu isi dengan LABEL (OPSIONAL) dan Form input dengan class 'form-control' lalu beri margin 1 -->
-          <div>
-            <label>Bukti</label>
-            <input class="form-control  m-1" type="file" name="bukti" required="" />
-          </div>
-
           <!-- Buat Tombol SIMPAN dan KEMBALI dengan class 'btn btn-success atau btn-primary' lalu beri margin1 -->
           <div>
             <button class="btn btn-success m-1" type="submit">
