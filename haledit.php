@@ -27,7 +27,7 @@
   </head>
   <body>
         <!-- Buat Form dengan method POST -->
-        <form class="p-5" method="POST" action="edit.php" enctype="multipart/form-data">
+        <form class="p-5" method="POST" action="edit.php">
 
           <!-- Teks Judul Ubah Pengaduan -->
           <h3 class="text-center text-primary"> Ubah Pengaduan</h3>
@@ -51,26 +51,11 @@
             </textarea>
           </div>
 
-          <!-- Buatlah div lalu isi dengan LABEL (OPSIONAL) dan Form input dengan class 'form-control' lalu beri margin 1 -->
-          <div>
-            <br>
-            Bukti
-            <input type="file" name="bukti" class="form-control" accept=".jpg, .jpeg, .png, .gif">
-          </div>
-
-          <!-- Review Bukti Sebelumnya -->
-          <div>
-            <br>
-            Foto Bukti Sebelumnya
-            <br>
-            <img class="img-thumbnail" src="gambar/<?php echo $data['bukti']; ?>" width=200>
-          </div>
-
           <!-- Tombol Simpan Perubahan -->
           <div>
             <br>
             <button class="btn btn-success" type="submit">Simpan</button>
-            <a class="btn btn-primary m-1" href="index.php">Kembali</a>
+            <a class="btn btn-primary" href="index.php">Kembali</a>
           </div>
 
       </form>
