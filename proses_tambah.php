@@ -6,12 +6,9 @@
 	// Membuat variabel untuk menampung data dari Formulir Tambah Pengaduan
   $tgl                 = $_POST['tgl'];
   $pengaduan           = $_POST['pengaduan'];
-  $ft                  = $_FILES['bukti']['name'];
-  $file                = $_FILES['bukti']['tmp_name'];
 
   // Menambahkan Pengaduan ke Database pada tabel LAPORAN
-  $sql = mysqli_query($koneksi, "insert into laporan(tgl,pengaduan,bukti) values('$tgl','$pengaduan','$ft')");
-  move_uploaded_file($file, "gambar/".$ft);
+  $sql = mysqli_query($koneksi, "insert into laporan(tgl,pengaduan) values('$tgl','$pengaduan')");
 
   if($sql){
      echo "<script>window.location='index.php';</script>";
