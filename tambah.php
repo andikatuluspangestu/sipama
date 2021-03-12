@@ -17,7 +17,6 @@
 
 </head>
   
-  <!-- Background warna biru -->
   <body>
     
     <!-- Buat Sebuah Container dengan CARD lalu beri margin-top 5 dan padding 5, lalu tengahkan objek menggunakan 'd-flex justify-content-center' -->
