@@ -4,17 +4,7 @@
   include('koneksi.php');
 
   // Memulai Session
-  session_start();
-
-  if(isset($_SESSION['username'])){
-
-      $username = $_SESSION['username'];
-
-  } else{
-
-      header("location:login.php");
-      
-  }
+  include 'session.php';
 
 ?>
 
