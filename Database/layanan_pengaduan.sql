@@ -31,17 +31,13 @@ CREATE TABLE `laporan` (
   `id` int(11) NOT NULL,
   `tgl` varchar(255) DEFAULT NULL,
   `pengaduan` text DEFAULT NULL,
-  `bukti` varchar(255) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 
 --
 -- Dumping data untuk tabel `laporan`
 --
 
-INSERT INTO `laporan` (`id`, `tgl`, `pengaduan`, `bukti`) VALUES
-(55, '11/03/2021', 'lorem', '5_6244555416689180701.jpg'),
-(62, '11/03/2021', 'tes', 'php-1024x538.png'),
-(63, '11/03/2021', 'tes12345', 'photo-1477764250597-dffe9f601ae8.jpeg');
+INSERT INTO `laporan` (`id`, `tgl`, `pengaduan`) VALUES (63, '11/03/2021', 'tes12345', 'photo-1477764250597-dffe9f601ae8.jpeg');
 
 -- --------------------------------------------------------
 
