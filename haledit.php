@@ -2,6 +2,8 @@
 
   include 'session.php';
 
+  include 'koneksi.php';
+
   // Mengecek apakah di url ada nilai GET ID
   if (isset($_GET['id'])) {
 
@@ -26,6 +28,7 @@
 
   </head>
   <body>
+
         <!-- Buat Form dengan method POST -->
         <form class="p-5" method="POST" action="edit.php">
 
@@ -43,6 +46,7 @@
           </div>
 
           <!-- Form Pengaduan -->
+
           <div>
             <br>
             Pengaduan
