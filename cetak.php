@@ -12,14 +12,13 @@
   <body>
 
     <div class="m-4">
-      <h2 class="text-center m-5 text-primary">Data Pengaduan</h2>
+      <h2 class="text-center m-5">Data Pengaduan</h2>
        </div>
 
         <table class="table">
-            <tr class="bg-primary text-white">
+            <tr>
               <th>Tanggal Pengaduan</th>
               <th>Laporan</th>
-              <th>Bukti</th>
             </tr>
           
             <?php
@@ -31,16 +30,19 @@
             <tr>
               <td><?php echo $row['tgl']; ?></td>
               <td><?php echo $row['pengaduan']; ?></td>
-              <td>
-                <img class="m-1" src="gambar/<?php echo $row['bukti']; ?>" width=100>
-              </td>
             </tr>
          
             <?php } ?>
           
         </table>
+        <span style="font-size: 11px; font-style: italic;"><?php echo 'Di Cetak pada   : ' . date('d-m-Y H:i:s'); ?></span>
       </div>
     </div>
+
+    <script type="text/javascript">
+      window.print();
+    </script>
+
   </body>
 </html>
 
