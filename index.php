@@ -25,23 +25,14 @@ include 'session.php';
 
       <!-- Buat div baris baru dengan class ROW -->
       <div class="row">
-
-        <!-- Buat div kolom baru dengan class COL dan bari margin-bottom atau mb-3 -->
         <div class="col mb-3">
 
-          <!-- Buat TIGA HYPRELINK untuk Tombol dengan class btn dan sesuaikan warna masing-masing seperti 
-
-          btn-success => Hijau
-          btn-secondary => Abu-abu
-          btn-danfer => Merah
-
-          -->
           <a class="btn btn-success" href="tambah.php">Tulis</a>
           <a class="btn btn-secondary" href="cetak.php">Cetak</a>
           <a class="btn btn-danger" href="logout.php">Keluar</a>
 
         </div>
-       </div>
+      </div>
 
 
         <!-- Buat table dengan CLASS TABLE -->
@@ -51,11 +42,13 @@ include 'session.php';
               Buat baris table atau TR dan kasih warna background biru dengan class BTN-PRIMARY (opsional) 
               lalu beri warna teks putih dengan class TEXT-WHITE
             -->
+
             <tr class="bg-primary text-white">
 
               <!-- Lalau buat 4 table heading atau TABEL JUDUL (th) -->
               <th>Tanggal Pengaduan</th>
               <th>Laporan</th>
+              <th>Foto</th>
               <th>Opsi</th>
             </tr>
           
@@ -84,6 +77,11 @@ include 'session.php';
 
               <!-- $row itu artinya baris, jadi kalimatnya gini.. PHP TAMPILKAN ADA YANG DI BARIS TABLE ID 'pengaduan' ke dalam TABLE DATA (td) -->
               <td><?php echo $row['pengaduan']; ?></td>
+
+              <!-- Form Foto -->
+              <td>
+                <img class="rounded m-1" src="gambar/<?php echo $row['bukti']; ?>" width=100> 
+              </td>
 
               <!-- Sttelah itu buat kembali DUA TABLE DATA (td) dan didalamnya buat DUA TOMBOL OPERASI ATAU AKSI SEPERTI HAPUS DAN EDIT -->
               <td>
