@@ -17,8 +17,10 @@
 
 </head>
   
+  <!-- Background warna biru -->
   <body>
-    
+  
+
     <!-- Buat Sebuah Container dengan CARD lalu beri margin-top 5 dan padding 5, lalu tengahkan objek menggunakan 'd-flex justify-content-center' -->
     <div class="container mt-5">
 
@@ -31,7 +33,7 @@
           <!-- Buatlah div lalu isi dengan LABEL (OPSIONAL) dan Form input dengan class 'form-control' lalu beri margin 1 -->
           <div>
             <label>Tanggal Pengaduan</label>
-            <input class="form-control m-1" type="text" name="tgl" value="<?php echo date('d/m/Y'); ?>" readonly />
+            <input class="form-control m-1" type="text" name="tgl" value="<?php echo date('d/m/y'); ?>" readonly />
           </div>
 
           <!-- Buatlah div lalu isi dengan LABEL (OPSIONAL) dan Form TEXTAREA dengan class 'form-control' lalu beri margin 1 -->
@@ -39,6 +41,12 @@
             <label>Pengaduan</label>
             <textarea class="form-control m-1" type="text" name="pengaduan" /></textarea>
           </div>
+
+          <!-- Form Upload Gambar -->
+          <td>
+            <label>Bukti</label>
+            <input class="form-control  m-1" type="file" name="bukti" required="" />
+          </td>
 
           <!-- Buat Tombol SIMPAN dan KEMBALI dengan class 'btn btn-success atau btn-primary' lalu beri margin1 -->
           <div>
