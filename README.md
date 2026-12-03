@@ -1,7 +1,3 @@
-
-
-DOKUMENTASI PENGGUNAAN - GITHUB
-
 ### 🎶 Pengenalan
 Aplikasi Sistem Pencatatan Pengaduan Masyarakat merupakan sebuah aplikasi berbasis WEB yang dibuat untuk memudahkan Pencatatan Data Pengaduan Masyarakat secara sederhana, mudah dan cepat. 
 Dibuat dengan PHP Native dan Framework CSS Bootstrap 5 Beta.
@@ -46,8 +42,6 @@ Aplikasi ini Open Source, jika kamu ingin berkontribusi dalam pengembangan untuk
 - [x] Print
 - [x] Dokumentasi Penggunaan
 - [ ] Belum Responsive
-
-#### 💖 Aplikasi dan project ini dibuat untuk latihan UKK Nafatul Adistianingrum SMK Negeri 1 Slawi 💖
 
 ### 📜 License 
 **Aplikasi Pencatatan Pengaduan Masyarakat is open-sourced software licensed under the MIT license**
